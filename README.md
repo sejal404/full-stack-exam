@@ -33,10 +33,7 @@ npm install
 npm run dev
 ```
 
-### Demo Accounts (Password: `demo123`)
-- **Host**: `host@quizarena.local`
-- **Player**: `player@quizarena.local`
-- **Admin**: `admin@quizarena.local`
+
 
 ## Team Branch Split (4 Conflict-Free Branches)
 See [TEAM_BRANCHES.md](TEAM_BRANCHES.md) for the exact 4-member ownership breakdown.
