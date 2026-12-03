@@ -17,5 +17,7 @@ Thumbs.db
 .vscode/
 *.iml
 
-# Original input zip
+# Original input zip & team distribution packages
 *.zip
+team_packages/
+.playwright-mcp/
