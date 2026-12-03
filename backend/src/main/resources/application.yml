@@ -36,10 +36,10 @@ jwt:
   refresh-expiration-ms: 604800000
 
 cors:
-  allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  allowed-origins: ${CORS_ORIGINS:http://localhost:*,http://127.0.0.1:*,http://192.168.*:*,http://172.*:*,http://10.*:*}
 
 websocket:
-  allowed-origins: ${WS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  allowed-origins: ${WS_ORIGINS:http://localhost:*,http://127.0.0.1:*,http://192.168.*:*,http://172.*:*,http://10.*:*}
 
 app:
   frontend:
